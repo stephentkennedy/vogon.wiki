@@ -1,5 +1,7 @@
 # Autoloaded Functions
 
+**Location:** /main/functions.php
+
 These functions are loaded by the bootstrap and are available throughout your application
 
 
