@@ -8,9 +8,13 @@ Extensions are intended to be completely self contained modules that can be drop
 Modules should have the following folder structure. All folders are optional, if you don't have any relevant files, simply omit the folder.
 
 -Main Folder
+
 --Class (Any classes your extension needs that are not in Vogon Core)
+
 --Controller
+
 --Model
+
 --View
 
 
