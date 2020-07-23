@@ -4,7 +4,7 @@ Controllers in Vogon should control what models and views are loaded in reaction
 
 There should be fewer controllers in your project than views or models so they should have a One to Many relationship.
 
-Controllers should be named "controller.[name].php" and placed either in the "/main/controller" directory or a "/ext/[extension]/controller" directory.
+Controllers should be named "controller.[name].php" and placed either in the "/main/controller" directory or a "/main/ext/[extension]/controller" directory.
 
 
 ## Good Controllers Don't
