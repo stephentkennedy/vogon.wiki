@@ -175,7 +175,7 @@ The available options are:
 Returns an array of records with meta data JOINed as if it were a single record.
 
 ### *private* buildParam($option, $field, $friendly = false, $compare = '=')
-This function is used to assemble the 'params' and `where` arrays for queries
+This function is used to assemble the `params` and `where` arrays for queries
 
 ### *private* metaJoin($fields)
 This function builds the raw SQL for the join queries.
