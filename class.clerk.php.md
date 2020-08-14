@@ -1,4 +1,4 @@
-# Clerk: Gets the data
+# Clerk: Manages the data
 Vogon, when run with a database, is designed so you can put anything but the most specialized data into two tables.
 
 These tables are `data` and `data_meta`.
